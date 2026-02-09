@@ -1,0 +1,64 @@
+<view class="container">
+  <view class="section hero">
+    <view class="hero-title">「星宠纪」宠物云端纪念馆</view>
+    <view class="hero-sub">爱不会因离别而消逝</view>
+    <view class="hero-actions">
+      <button class="primary-btn" open-type="getUserInfo">微信登录</button>
+      <button class="secondary-btn" bindtap="handleSignIn">今日签到 +5</button>
+    </view>
+    <view class="hero-balance">星宠币余额：{{coinBalance}}</view>
+  </view>
+
+  <view class="section">
+    <view class="section-title">活动公告</view>
+    <swiper indicator-dots="true" autoplay="true" interval="4000" circular="true" class="banner-swiper">
+      <block wx:for="{{banners}}" wx:key="title">
+        <swiper-item>
+          <view class="banner-item">
+            <view class="banner-title">{{item.title}}</view>
+            <view class="banner-desc">{{item.desc}}</view>
+          </view>
+        </swiper-item>
+      </block>
+    </swiper>
+  </view>
+
+  <view class="section daily">
+    <view class="section-title">每日一语</view>
+    <view class="daily-quote">{{dailyQuote}}</view>
+  </view>
+
+  <view class="section search">
+    <view class="section-title">搜索纪念馆 & 流浪动物助力</view>
+    <view class="card-row">
+      <button class="secondary-btn" bindtap="handleSearch">搜索纪念馆</button>
+      <button class="secondary-btn" bindtap="handleRescueSupport">助力流浪基地</button>
+    </view>
+    <view class="rescue">
+      <view class="rescue-title">{{rescueBase.name}}</view>
+      <view class="text-muted">{{rescueBase.intro}}</view>
+      <view class="rescue-meta">助力人数：{{rescueBase.supporters}} · {{rescueBase.activity}}</view>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="section-title">星光纪念馆</view>
+    <block wx:for="{{memorials}}" wx:key="id">
+      <view class="memorial-card" bindtap="goMemorialDetail" data-id="{{item.id}}">
+        <view class="memorial-header">
+          <view>
+            <view class="memorial-name">{{item.name}}</view>
+            <view class="text-muted">{{item.breed}} · 相伴 {{item.days}} 天</view>
+          </view>
+          <view class="badge">{{item.story}}</view>
+        </view>
+        <view class="memorial-gifts">
+          <view>🕯️ {{item.candles}}</view>
+          <view>❤️ {{item.hearts}}</view>
+          <view>🌸 {{item.flowers}}</view>
+          <view>⭐ {{item.coins}}</view>
+        </view>
+      </view>
+    </block>
+  </view>
+</view>

@@ -1,0 +1,38 @@
+.star-sky {
+  background: linear-gradient(180deg, #1d2250, #2b3169);
+  color: #ffffff;
+}
+
+.headline {
+  margin-top: 12rpx;
+  font-size: 28rpx;
+  opacity: 0.9;
+}
+
+.message-card {
+  background: #f6f7ff;
+  padding: 20rpx;
+  border-radius: 20rpx;
+  margin-bottom: 16rpx;
+}
+
+.message-pet {
+  font-weight: 600;
+  margin-bottom: 6rpx;
+}
+
+.message-content {
+  font-size: 28rpx;
+  margin-bottom: 8rpx;
+}
+
+.floating-btn {
+  position: fixed;
+  right: 32rpx;
+  bottom: 120rpx;
+  background: #5b6aff;
+  color: #ffffff;
+  border-radius: 999rpx;
+  padding: 20rpx 32rpx;
+  box-shadow: 0 12rpx 28rpx rgba(34, 46, 111, 0.35);
+}

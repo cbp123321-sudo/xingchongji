@@ -1,0 +1,23 @@
+<view class="container">
+  <view class="section profile-card">
+    <view class="profile-name">{{user.name}}</view>
+    <view class="text-muted">{{user.level}}</view>
+    <view class="profile-coins">纪念币余额：{{user.coins}}</view>
+  </view>
+
+  <view class="section">
+    <view class="section-title">纪念币体系</view>
+    <block wx:for="{{benefits}}" wx:key="title">
+      <view class="benefit-row">
+        <view>{{item.title}}</view>
+        <view class="text-muted">{{item.desc}}</view>
+      </view>
+    </block>
+  </view>
+
+  <view class="section">
+    <view class="section-title">{{partner.title}}</view>
+    <view class="text-muted">{{partner.desc}}</view>
+    <button class="primary-btn" bindtap="handleGeneratePoster">生成专属海报</button>
+  </view>
+</view>

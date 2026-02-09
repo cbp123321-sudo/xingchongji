@@ -1,0 +1,19 @@
+<view class="container">
+  <view class="section star-sky">
+    <view class="section-title">星球社区</view>
+    <view class="headline">{{headline}}</view>
+  </view>
+
+  <view class="section">
+    <view class="section-title">纪念留言</view>
+    <block wx:for="{{messages}}" wx:key="date">
+      <view class="message-card">
+        <view class="message-pet">给 {{item.pet}}</view>
+        <view class="message-content">{{item.content}}</view>
+        <view class="text-muted">{{item.author}} · {{item.date}}</view>
+      </view>
+    </block>
+  </view>
+
+  <button class="floating-btn" bindtap="handleCreateMessage">+ 发布思念</button>
+</view>
