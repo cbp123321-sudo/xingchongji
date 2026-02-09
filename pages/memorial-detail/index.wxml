@@ -1,0 +1,59 @@
+<view class="detail" style="padding: 24rpx;">
+  <view class="section cover">
+    <view class="cover-title">{{pet.name}}</view>
+    <view class="text-muted">{{pet.breed}} · {{pet.life}}</view>
+    <view class="cover-quote">{{pet.quote}}</view>
+    <view class="badge">背景：{{pet.background}}</view>
+    <view class="balance">星宠币余额：{{coinBalance}}</view>
+  </view>
+
+  <view class="section">
+    <view class="section-title">思念动态</view>
+    <block wx:for="{{pet.memories}}" wx:key="date">
+      <view class="memory-item">
+        <view>{{item.user}} · {{item.date}}</view>
+        <view class="text-muted">{{item.content}}</view>
+      </view>
+    </block>
+  </view>
+
+  <view class="section">
+    <view class="section-title">送礼物</view>
+    <view class="gift-grid">
+      <block wx:for="{{giftList}}" wx:key="name">
+        <button class="gift-btn" data-cost="{{item.cost}}" bindtap="handleGiftSend">
+          {{item.name}} · {{item.cost}}币
+        </button>
+      </block>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="section-title">点亮纪念</view>
+    <view class="gift-grid">
+      <block wx:for="{{pet.gifts}}" wx:key="name">
+        <button class="gift-btn" data-cost="{{item.cost}}" bindtap="handleGiftSend">
+          {{item.icon}} {{item.name}} · {{item.cost}}币
+        </button>
+      </block>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="section-title">写信祝福</view>
+    <view class="letter">
+      <view class="text-muted">他很愿意听到你现在的想法……</view>
+      <button class="primary-btn" bindtap="handleWriteLetter">写信 ✉️（5星宠币）</button>
+    </view>
+    <view class="letter-preview">
+      <view class="badge">回信预览</view>
+      <view class="text-muted">短暂等待后，会收到一封爱的回信（后台或AI回复）。</view>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="section-title">时光记忆</view>
+    <view class="text-muted">上传照片或文字，免费保存在你的纪念馆中。</view>
+    <button class="secondary-btn" bindtap="handleSaveMemory">保存时光记忆</button>
+  </view>
+</view>

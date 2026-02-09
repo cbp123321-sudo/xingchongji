@@ -1,0 +1,35 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/memorial-detail/index",
+    "pages/community/index",
+    "pages/profile/index",
+    "pages/create/index"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTitleText": "星宠纪",
+    "navigationBarTextStyle": "black"
+  },
+  "tabBar": {
+    "color": "#8d8d8d",
+    "selectedColor": "#5b6aff",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "星宠馆"
+      },
+      {
+        "pagePath": "pages/community/index",
+        "text": "星球"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "我的"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+<view class="container">
+  <view class="section">
+    <view class="section-title">创建纪念馆流程</view>
+    <block wx:for="{{steps}}" wx:key="item">
+      <view class="step-item">{{index + 1}}. {{item}}</view>
+    </block>
+  </view>
+
+  <view class="section price-card">
+    <view class="price-title">纪念馆创建费用</view>
+    <view class="price">¥ {{price}}</view>
+    <button class="primary-btn" bindtap="handleCreate">完成创建</button>
+  </view>
+</view>

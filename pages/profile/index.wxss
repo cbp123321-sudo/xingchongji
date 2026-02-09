@@ -1,0 +1,21 @@
+.profile-card {
+  background: linear-gradient(135deg, #f6f7ff, #ffffff);
+  text-align: left;
+}
+
+.profile-name {
+  font-size: 34rpx;
+  font-weight: 700;
+}
+
+.profile-coins {
+  margin-top: 12rpx;
+  color: #4a4f66;
+}
+
+.benefit-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12rpx 0;
+  border-bottom: 1rpx solid #f0f1f7;
+}
